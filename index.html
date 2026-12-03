@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ece Aykac · Solutions Marketing</title>
+<title>Ece Aykac · Enterprise Content Marketing</title>
+<meta name="description" content="Selected content marketing work by Ece Aykac: enterprise campaigns, technical guides, editorial programs, advertising and video.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
@@ -594,6 +595,24 @@
     .vertical-top { flex-direction: column; gap: 2px; }
     .vertical-proof { text-align: left; }
   }
+
+  /* Selected samples and advisory case */
+  .sample-index { margin-bottom: 36px; padding-bottom: 24px; border-bottom: 1px solid var(--rule); }
+  .sample-index h2 { font-size: 16px; font-weight: 500; margin-bottom: 12px; }
+  .sample-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .sample-grid a { border: 1px solid var(--rule); border-radius: 4px; padding: 12px 14px; color: var(--ink); text-decoration: none; }
+  .sample-grid a:hover { background: var(--bg-hover); }
+  .sample-grid strong, .sample-grid span { display: block; }
+  .sample-grid strong { font-size: 13px; font-weight: 500; }
+  .sample-grid span { color: var(--ink-mid); font-size: 11px; margin-top: 2px; }
+  [id^="sample-"] { scroll-margin-top: 80px; }
+  .decka-case { border: 1px solid var(--rule); border-radius: 4px; padding: 24px; }
+  .decka-case h3 { font-size: 20px; font-weight: 500; margin: 8px 0; }
+  .decka-case p { color: var(--ink-mid); font-size: 13px; }
+  .decka-details { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; margin: 20px 0; }
+  .decka-details h4 { font-size: 12px; font-weight: 500; margin-bottom: 5px; }
+  .row-company.decka { color: #397063; }
+  @media (max-width: 600px) { .sample-grid,.decka-details { grid-template-columns: 1fr; } .decka-case { padding: 16px; } }
 </style>
 </head>
 <body>
@@ -607,15 +626,15 @@
 </div>
 
 <div class="header">
-  <h1>Deep on one industry, fast into the next.</h1>
-  <p class="header-bio">Solutions marketer with 10+ years in B2B. At Datadog, I built AI-first positioning across B2C verticals, giving each sub-sector its own story for technical and business buyers on one platform narrative.</p>
+  <h1>Content for complex technology.</h1>
+  <p class="header-bio">I help technical and business audiences understand, evaluate and adopt complex products. My work spans enterprise content strategy, hands-on writing and integrated campaigns at Datadog, Meta and Twilio, with recent startup advisory work.</p>
   <div class="header-tags">
     <button class="tag active" data-filter="all">All</button>
-    <button class="tag" data-filter="industries">Industry</button>
-    <button class="tag" data-filter="plays,technical">Cross-Industry</button>
-    <button class="tag" data-filter="enablement">Sales Enablement</button>
-    <button class="tag" data-filter="partners,persona">Partners &amp; Personas</button>
-    <button class="tag" data-filter="proof">Customer Proof</button>
+    <button class="tag" data-filter="plays,industries">Enterprise Campaigns</button>
+    <button class="tag" data-filter="technical">Technical Content</button>
+    <button class="tag" data-filter="partners,persona">Editorial &amp; Partner Content</button>
+    <button class="tag" data-filter="enablement,proof">Sales &amp; Customer Content</button>
+    <button class="tag" data-filter="decka">Startup Advisory</button>
   </div>
 </div>
 
@@ -623,29 +642,153 @@
   <aside class="sidebar">
     <p class="sidebar-label">Sections</p>
     <nav>
-      <a href="#industries">Industry Solutions</a>
-      <a href="#plays">Cross-Industry Plays</a>
-      <a href="#technical">Technical Solutions</a>
+      <a href="#plays">Enterprise Campaigns</a>
+      <a href="#technical">Technical Content</a>
+      <a href="#industries">Industry Campaigns</a>
+      <a href="#partners">Partner &amp; Editorial Content</a>
+      <a href="#persona">Thought Leadership</a>
       <a href="#enablement">Sales Enablement</a>
-      <a href="#partners">Partner Solutions</a>
-      <a href="#persona">Persona Solutions</a>
-      <a href="#proof">Customer Proof</a>
+      <a href="#proof">Customer Stories</a>
+      <a href="#decka">Startup Advisory</a>
     </nav>
     <div class="sidebar-stats">
-      <div><div class="stat-number">3</div><div class="stat-label">B2C verticals built</div></div>
-      <div><div class="stat-number">3</div><div class="stat-label">companies</div></div>
+      <div><div class="stat-number">3</div><div class="stat-label">industry content programs</div></div>
+      <div><div class="stat-number">3</div><div class="stat-label">B2B SaaS companies</div></div>
       <div><div class="stat-number">10+</div><div class="stat-label">years</div></div>
     </div>
   </aside>
 
   <div class="content">
 
+    <div class="sample-index" aria-label="Selected writing and campaign samples">
+      <h2>Start with a sample</h2>
+      <div class="sample-grid">
+        <a href="#sample-guide"><strong>Long-form guide</strong><span>Cloud Excellence ebook · Evaluation</span></a>
+        <a href="#sample-blog"><strong>Blog post</strong><span>Architecture Center launch · Discovery</span></a>
+        <a href="#sample-brief"><strong>Solution brief</strong><span>AWS Well-Architected · Adoption</span></a>
+        <a href="#sample-ad"><strong>Carousel ad</strong><span>Super Bowl campaign · Industry awareness</span></a>
+        <a href="#sample-video"><strong>Video</strong><span>Tool consolidation · Use-case introduction</span></a>
+        <a href="#decka"><strong>Startup advisory</strong><span>Decka · Positioning and messaging</span></a>
+      </div>
+    </div>
+
+    <section class="section" id="plays">
+      <div class="section-header">
+        <span class="section-title">Enterprise Campaigns</span>
+        <span class="section-count">11</span>
+      </div>
+      <p class="section-intro">Campaign content designed around the enterprise buying journey: videos introduce use cases, long-form guides support evaluation, and integration briefs help technical teams plan adoption.</p>
+      <a id="sample-video" class="featured-row" href="https://youtu.be/vjNJgg50ti8" target="_blank">
+        <div class="thumb"><img src="https://img.youtube.com/vi/vjNJgg50ti8/maxresdefault.jpg" alt="Datadog for Tool Consolidation"></div>
+        <div class="featured-body">
+          <div class="featured-top">
+            <span class="featured-badge">Featured</span>
+            <span class="row-company dd">Datadog</span>
+          </div>
+          <div class="featured-title">Tool Consolidation</div>
+          <div class="featured-desc">Reframed the product portfolio as a unified platform. A short-form video introduced the use case; the solution page and brief gave technical and executive buyers more detail for evaluation.</div>
+          <div class="featured-meta">Campaign · Video script, web page, two-pager</div>
+        </div>
+      </a>
+      <a class="list-row" href="https://www.datadoghq.com/solutions/monitoring-consolidation/" target="_blank">
+        <span class="row-company dd">Datadog</span>
+        <span class="row-title">Tool Consolidation: Unify Teams, Tools, and Technologies</span>
+        <span class="row-type">Solution Page</span>
+        <span class="row-arrow">↗</span>
+      </a>
+      <a class="list-row" href="https://lp.datadoghq.com/rs/875-UVY-685/images/Content-SolutionBriefToolConsolidation.pdf" target="_blank">
+        <span class="row-company dd">Datadog</span>
+        <span class="row-title">Tool Consolidation Solution Brief</span>
+        <span class="row-type">Solution Brief</span>
+        <span class="row-arrow">↗</span>
+      </a>
+      <a id="sample-guide" class="featured-row" href="https://lp.datadoghq.com/rs/875-UVY-685/images/eBook-AWSCloudExcellence.pdf" target="_blank">
+        <div class="thumb"><img src="thumb-aws-ebook.png" alt="Cloud Excellence Series"></div>
+        <div class="featured-body">
+          <div class="featured-top">
+            <span class="featured-badge">Featured</span>
+            <span class="row-company dd">Datadog</span>
+          </div>
+          <div class="featured-title">Cloud Migration: Cloud Excellence Series</div>
+          <div class="featured-desc">Used cloud providers’ established adoption frameworks to build long-form ebooks for technical decision-makers and Well-Architected integration briefs for practitioners. The formats supported different stages of the same buying journey.</div>
+          <div class="featured-meta">Integrated campaign · 6 assets · Ebooks and solution briefs</div>
+        </div>
+      </a>
+      <a class="list-row" href="https://lp.datadoghq.com/rs/875-UVY-685/images/eBook-GCPCloudExcellence.pdf?version=0" target="_blank">
+        <span class="row-company dd">Datadog</span>
+        <span class="row-title">Cloud Excellence: GCP Migration</span>
+        <span class="row-type">Ebook</span>
+        <span class="row-arrow">↗</span>
+      </a>
+      <a class="list-row" href="https://lp.datadoghq.com/rs/875-UVY-685/images/eBook-AzureCloudExcellence.pdf?version=0" target="_blank">
+        <span class="row-company dd">Datadog</span>
+        <span class="row-title">Cloud Excellence: Azure Migration</span>
+        <span class="row-type">Ebook</span>
+        <span class="row-arrow">↗</span>
+      </a>
+      <a id="sample-brief" class="list-row" href="https://lp.datadoghq.com/rs/875-UVY-685/images/SolutionBrief-AWSCloudIntegrations.pdf" target="_blank">
+        <span class="row-company dd">Datadog</span>
+        <span class="row-title">Cloud Excellence: AWS Well-Architected</span>
+        <span class="row-type">Solution Brief</span>
+        <span class="row-arrow">↗</span>
+      </a>
+      <a class="list-row" href="https://lp.datadoghq.com/rs/875-UVY-685/images/SolutionBrief-AzureCloudIntegrations.pdf?version=1" target="_blank">
+        <span class="row-company dd">Datadog</span>
+        <span class="row-title">Cloud Excellence: Azure Well-Architected</span>
+        <span class="row-type">Solution Brief</span>
+        <span class="row-arrow">↗</span>
+      </a>
+      <a class="list-row" href="https://lp.datadoghq.com/rs/875-UVY-685/images/SolutionBrief-GCPCloudIntegrations.pdf?version=0" target="_blank">
+        <span class="row-company dd">Datadog</span>
+        <span class="row-title">Cloud Excellence: GCP Well-Architected</span>
+        <span class="row-type">Solution Brief</span>
+        <span class="row-arrow">↗</span>
+      </a>
+      <a class="list-row" href="https://lp.datadoghq.com/rs/875-UVY-685/images/SolutionBrief-DigitalTransformationPlatform.pdf?version=0" target="_blank">
+        <span class="row-company dd">Datadog</span>
+        <span class="row-title">Digital Transformation Platform</span>
+        <span class="row-type">Solution Brief</span>
+        <span class="row-arrow">↗</span>
+      </a>
+      <a class="list-row" href="https://www.youtube.com/watch?v=PqNYpXKsWrk" target="_blank">
+        <span class="row-company dd">Datadog</span>
+        <span class="row-title">Datadog for Cloud Operational Excellence</span>
+        <span class="row-type">Short-form video</span>
+        <span class="row-arrow">↗</span>
+      </a>
+    </section>
+
+    <section class="section" id="technical">
+      <div class="section-header">
+        <span class="section-title">Technical Content &amp; Adoption</span>
+        <span class="section-count">2</span>
+      </div>
+      <a class="featured-row" href="https://www.datadoghq.com/architecture" target="_blank">
+        <div class="thumb"><img src="thumb-architecture.png" alt="Datadog Architecture Center"></div>
+        <div class="featured-body">
+          <div class="featured-top">
+            <span class="featured-badge">Featured</span>
+            <span class="row-company dd">Datadog</span>
+          </div>
+          <div class="featured-title">Datadog Architecture Center</div>
+          <div class="featured-desc">Developed the editorial framework and search-informed topics with solutions architects and technical teams. Implementation guides and diagrams helped practitioners evaluate architecture patterns and gave sales engineers reusable technical content.</div>
+          <div class="featured-meta">Technical guides · SEO · Product adoption</div>
+        </div>
+      </a>
+      <a id="sample-blog" class="list-row" href="https://www.datadoghq.com/blog/datadog-architecture-center/" target="_blank">
+        <span class="row-company dd">Datadog</span>
+        <span class="row-title">Introducing the Datadog Architecture Center</span>
+        <span class="row-type">Launch Post</span>
+        <span class="row-arrow">↗</span>
+      </a>
+    </section>
+
     <section class="section" id="industries">
       <div class="section-header">
-        <span class="section-title">Industry Solutions</span>
+        <span class="section-title">Industry Campaigns</span>
         <span class="section-count">3 verticals</span>
       </div>
-      <p class="section-intro">AI-first positioning for Datadog's B2C verticals. Each vertical gets its own pillars and story, built on themes that carry across all of them.</p>
+      <p class="section-intro">Enterprise content programs for three operationally complex industries. Shared platform themes were adapted to distinct buyer profiles, industry challenges and flagship moments, with web pages, technical briefs and social campaign creative.</p>
       <div class="themes">
         <span class="themes-label">Shared themes</span>
         <span class="theme-chip">User experience</span>
@@ -753,7 +896,7 @@
         <div class="moment-strip six"><img src="wc1.jpg" alt="World Cup campaign creative 1" loading="lazy"><img src="wc2.jpg" alt="World Cup campaign creative 2" loading="lazy"><img src="wc3.jpg" alt="World Cup campaign creative 3" loading="lazy"><img src="wc4.jpg" alt="World Cup campaign creative 4" loading="lazy"><img src="wc5.jpg" alt="World Cup campaign creative 5" loading="lazy"><img src="wc6.jpg" alt="World Cup campaign creative 6" loading="lazy"></div>
         <div class="moment-meta">Reached 15K+ unique members · The phased format became the team's peak-season template</div>
       </div>
-      <div class="moment">
+      <div class="moment" id="sample-ad">
         <div class="moment-top"><div class="moment-title">Super Bowl: Protecting the Big Game viewer experience</div><div class="moment-tag">Media &amp; Streaming · Promoted ad</div></div>
         <div class="moment-desc">Datadog's first industry-specific social promotion, built for streaming teams ahead of the Super Bowl: when delivery breaks down, so does the viewer experience.</div>
         <div class="moment-strip five"><img src="sb1.jpg" alt="Super Bowl ad creative 1" loading="lazy"><img src="sb2.jpg" alt="Super Bowl ad creative 2" loading="lazy"><img src="sb3.jpg" alt="Super Bowl ad creative 3" loading="lazy"><img src="sb4.jpg" alt="Super Bowl ad creative 4" loading="lazy"><img src="sb5.jpg" alt="Super Bowl ad creative 5" loading="lazy"></div>
@@ -761,113 +904,119 @@
       </div>
     </section>
 
-    <section class="section" id="plays">
+    <section class="section" id="partners">
       <div class="section-header">
-        <span class="section-title">Cross-Industry Plays</span>
-        <span class="section-count">11</span>
+        <span class="section-title">Partner &amp; Editorial Content</span>
+        <span class="section-count">7</span>
       </div>
-      <p class="section-intro">Horizontal solutions that run across every vertical, positioned for executive buyers.</p>
-      <a class="featured-row" href="https://youtu.be/vjNJgg50ti8" target="_blank">
-        <div class="thumb"><img src="https://img.youtube.com/vi/vjNJgg50ti8/maxresdefault.jpg" alt="Datadog for Tool Consolidation"></div>
+      <p class="section-intro">Content for Meta’s partner ecosystem, from agency-led brand positioning and research-informed sales narratives to partner education, paid social and email campaigns.</p>
+      <div class="featured-row" style="cursor:default;">
+        <div class="thumb"><div class="thumb-placeholder meta-thumb"><div class="thumb-placeholder-label">Meta</div><div class="thumb-placeholder-type">Partner Campaign</div></div></div>
         <div class="featured-body">
-          <div class="featured-top">
-            <span class="featured-badge">Featured</span>
-            <span class="row-company dd">Datadog</span>
-          </div>
-          <div class="featured-title">Tool Consolidation</div>
-          <div class="featured-desc">Moved the story from individual products to one platform for executive buyers, with a solution page, brief, and a scripted video for technical and executive audiences.</div>
-          <div class="featured-meta">Cross-Industry Play · +53% signups in two months · Video: 48K views</div>
+          <div class="featured-top"><span class="featured-badge">Featured</span><span class="row-company meta">Meta</span></div>
+          <div class="featured-title">Partner Adoption Campaign</div>
+          <div class="featured-desc">Wrote paid social and nurture copy for campaigns connecting advertisers with relevant partners. Results from the first pilot informed a streamlined funnel, region-specific recommendations and a revised mobile landing page.</div>
+          <div class="featured-meta">Integrated campaign · Ad and email copy · Performance-led iteration</div>
         </div>
-      </a>
-      <a class="list-row" href="https://www.datadoghq.com/solutions/monitoring-consolidation/" target="_blank">
-        <span class="row-company dd">Datadog</span>
-        <span class="row-title">Tool Consolidation: Unify Teams, Tools, and Technologies</span>
-        <span class="row-type">Solution Page</span>
+      </div>
+      <div class="stat-grid">
+        <div class="stat-cell"><div class="stat-cell-num">11.7K</div><div class="stat-cell-label">landing page visitors</div></div>
+        <div class="stat-cell"><div class="stat-cell-num">+27%</div><div class="stat-cell-label">conversion vs. pilot 1</div></div>
+        <div class="stat-cell"><div class="stat-cell-num">4x</div><div class="stat-cell-label">mobile CTR vs. pilot 1</div></div>
+        <div class="stat-cell"><div class="stat-cell-num">+183%</div><div class="stat-cell-label">vs. lead target</div></div>
+        <div class="stat-cell"><div class="stat-cell-num">1,365</div><div class="stat-cell-label">advertisers converted to partner spend</div></div>
+        <div class="stat-cell"><div class="stat-cell-num">$2.7M</div><div class="stat-cell-label">annual revenue impact</div></div>
+      </div>
+      <a class="list-row" href="https://web.archive.org/web/20210308183016/https://www.facebook.com/business/marketing-partners/creative-partners-video" target="_blank">
+        <span class="row-company meta">Meta</span>
+        <span class="row-title">Facebook Marketing Partners: Creative &amp; Video</span>
+        <span class="row-type">Partner Solution Page <span class="archived">· archived</span></span>
         <span class="row-arrow">↗</span>
       </a>
-      <a class="list-row" href="https://lp.datadoghq.com/rs/875-UVY-685/images/Content-SolutionBriefToolConsolidation.pdf" target="_blank">
-        <span class="row-company dd">Datadog</span>
-        <span class="row-title">Tool Consolidation Solution Brief</span>
-        <span class="row-type">Solution Brief</span>
+      <a class="list-row" href="https://web.archive.org/web/20210226173953/https://www.facebook.com/business/marketing-partners/lead-ads-partners-for-business" target="_blank">
+        <span class="row-company meta">Meta</span>
+        <span class="row-title">Facebook Marketing Partners: Lead Ads</span>
+        <span class="row-type">Partner Solution Page <span class="archived">· archived</span></span>
         <span class="row-arrow">↗</span>
       </a>
-      <a class="featured-row" href="https://lp.datadoghq.com/rs/875-UVY-685/images/eBook-AWSCloudExcellence.pdf" target="_blank">
-        <div class="thumb"><img src="thumb-aws-ebook.png" alt="Cloud Excellence Series"></div>
-        <div class="featured-body">
-          <div class="featured-top">
-            <span class="featured-badge">Featured</span>
-            <span class="row-company dd">Datadog</span>
-          </div>
-          <div class="featured-title">Cloud Migration: Cloud Excellence Series</div>
-          <div class="featured-desc">Recast cloud migration as enterprise modernization, built on the AWS, Google Cloud, and Azure adoption frameworks buyers already trusted: migration ebooks plus Well-Architected solution briefs.</div>
-          <div class="featured-meta">Cross-Industry Play · 6 assets · Contributed to 1,000 MQLs and 45 new opportunities</div>
-        </div>
-      </a>
-      <a class="list-row" href="https://lp.datadoghq.com/rs/875-UVY-685/images/eBook-GCPCloudExcellence.pdf?version=0" target="_blank">
-        <span class="row-company dd">Datadog</span>
-        <span class="row-title">Cloud Excellence: GCP Migration</span>
-        <span class="row-type">Ebook</span>
+      <a class="list-row" href="https://web.archive.org/web/20210309172134/https://www.facebook.com/business/marketing-partners/messaging-partners-for-businesses/" target="_blank">
+        <span class="row-company meta">Meta</span>
+        <span class="row-title">Facebook Marketing Partners: Messaging</span>
+        <span class="row-type">Partner Solution Page <span class="archived">· archived</span></span>
         <span class="row-arrow">↗</span>
       </a>
-      <a class="list-row" href="https://lp.datadoghq.com/rs/875-UVY-685/images/eBook-AzureCloudExcellence.pdf?version=0" target="_blank">
-        <span class="row-company dd">Datadog</span>
-        <span class="row-title">Cloud Excellence: Azure Migration</span>
-        <span class="row-type">Ebook</span>
+      <a class="list-row" href="https://web.archive.org/web/20210302065345/https://www.facebook.com/business/marketing-partners/partner-news/moving-with-video-playbook" target="_blank">
+        <span class="row-company meta">Meta</span>
+        <span class="row-title">Grow Your Business with Advice from Our Partners</span>
+        <span class="row-type">Playbook <span class="archived">· archived</span></span>
         <span class="row-arrow">↗</span>
       </a>
-      <a class="list-row" href="https://lp.datadoghq.com/rs/875-UVY-685/images/SolutionBrief-AWSCloudIntegrations.pdf" target="_blank">
-        <span class="row-company dd">Datadog</span>
-        <span class="row-title">Cloud Excellence: AWS Well-Architected</span>
-        <span class="row-type">Solution Brief</span>
+      <a class="list-row" href="https://web.archive.org/web/20210303024705/https://www.facebook.com/business/marketing-partners/partner-news/introducing-new-ways-for-partners-to-support-businesses-advertising-on-facebook" target="_blank">
+        <span class="row-company meta">Meta</span>
+        <span class="row-title">Introducing New Ways for Partners to Support Businesses Advertising on Facebook</span>
+        <span class="row-type">Launch Post <span class="archived">· archived</span></span>
         <span class="row-arrow">↗</span>
       </a>
-      <a class="list-row" href="https://lp.datadoghq.com/rs/875-UVY-685/images/SolutionBrief-AzureCloudIntegrations.pdf?version=1" target="_blank">
-        <span class="row-company dd">Datadog</span>
-        <span class="row-title">Cloud Excellence: Azure Well-Architected</span>
-        <span class="row-type">Solution Brief</span>
-        <span class="row-arrow">↗</span>
-      </a>
-      <a class="list-row" href="https://lp.datadoghq.com/rs/875-UVY-685/images/SolutionBrief-GCPCloudIntegrations.pdf?version=0" target="_blank">
-        <span class="row-company dd">Datadog</span>
-        <span class="row-title">Cloud Excellence: GCP Well-Architected</span>
-        <span class="row-type">Solution Brief</span>
-        <span class="row-arrow">↗</span>
-      </a>
-      <a class="list-row" href="https://lp.datadoghq.com/rs/875-UVY-685/images/SolutionBrief-DigitalTransformationPlatform.pdf?version=0" target="_blank">
-        <span class="row-company dd">Datadog</span>
-        <span class="row-title">Digital Transformation Platform</span>
-        <span class="row-type">Solution Brief</span>
-        <span class="row-arrow">↗</span>
-      </a>
-      <a class="list-row" href="https://www.youtube.com/watch?v=PqNYpXKsWrk" target="_blank">
-        <span class="row-company dd">Datadog</span>
-        <span class="row-title">Datadog for Cloud Operational Excellence</span>
-        <span class="row-type">Video · 11K views</span>
+      <a class="list-row" href="https://web.archive.org/web/20210302190721/https://www.facebook.com/business/marketing-partners/partner-news/introducing-a-brand-safety-certification-for-facebook-marketing-partners" target="_blank">
+        <span class="row-company meta">Meta</span>
+        <span class="row-title">Introducing a Brand Safety Certification for Facebook Marketing Partners</span>
+        <span class="row-type">Launch Post <span class="archived">· archived</span></span>
         <span class="row-arrow">↗</span>
       </a>
     </section>
 
-    <section class="section" id="technical">
+    <section class="section" id="persona">
       <div class="section-header">
-        <span class="section-title">Solutions with Technical Teams</span>
-        <span class="section-count">2</span>
+        <span class="section-title">Thought Leadership &amp; Guides</span>
+        <span class="section-count">7</span>
       </div>
-      <a class="featured-row" href="https://www.datadoghq.com/architecture" target="_blank">
-        <div class="thumb"><img src="thumb-architecture.png" alt="Datadog Architecture Center"></div>
+      <p class="section-intro">Long-form guides and thought leadership for marketing decision-makers and agencies, translating API capabilities into business use cases.</p>
+      <a class="featured-row" href="https://web.archive.org/web/20170704153358/https://drive.google.com/open?id=0B1zCrQ269g1haUtaRG43aVVRMjA" target="_blank">
+        <div class="thumb"><img src="thumb-twilio-roi.png" alt="Three Ways to Optimize Campaign ROI"></div>
         <div class="featured-body">
           <div class="featured-top">
             <span class="featured-badge">Featured</span>
-            <span class="row-company dd">Datadog</span>
+            <span class="row-company tw">Twilio</span>
           </div>
-          <div class="featured-title">Datadog Architecture Center</div>
-          <div class="featured-desc">Reference architectures and implementation guides built with Solutions Architects and Technical Solutions, giving sellers validated architectures for conversations with technical evaluators.</div>
-          <div class="featured-meta">Technical Solutions · 3x its deliverable goal</div>
+          <div class="featured-title">Three Ways to Optimize Campaign ROI</div>
+          <div class="featured-desc">Translated call tracking APIs into campaign ROI strategies for marketing decision-makers.</div>
+          <div class="featured-meta">Ebook · Marketing persona <span class="archived">· archived</span></div>
         </div>
       </a>
-      <a class="list-row" href="https://www.datadoghq.com/blog/datadog-architecture-center/" target="_blank">
-        <span class="row-company dd">Datadog</span>
-        <span class="row-title">Introducing the Datadog Architecture Center</span>
-        <span class="row-type">Launch Post</span>
+      <a class="list-row" href="https://web.archive.org/web/20201123062230/https://drive.google.com/file/d/1ssjR7Ie4koF1s3hmBPiXTVODYp-4K07L/view" target="_blank">
+        <span class="row-company tw">Twilio</span>
+        <span class="row-title">The Marketer&#x27;s Guide to APIs</span>
+        <span class="row-type">Ebook <span class="archived">· archived</span></span>
+        <span class="row-arrow">↗</span>
+      </a>
+      <a class="list-row" href="https://web.archive.org/web/20201022124357/https://www.twilio.com/learn/call-and-text-marketing/the-marketers-guide-to-text-messaging" target="_blank">
+        <span class="row-company tw">Twilio</span>
+        <span class="row-title">The Marketer&#x27;s Guide to Text Messaging</span>
+        <span class="row-type">Guide <span class="archived">· archived</span></span>
+        <span class="row-arrow">↗</span>
+      </a>
+      <a class="list-row" href="https://web.archive.org/web/20170704153358/https://martech.org/use-apis-increase-offline-conversions/" target="_blank">
+        <span class="row-company tw">Twilio</span>
+        <span class="row-title">Use APIs to Increase Offline Conversions</span>
+        <span class="row-type">Contributed Article · MarTech <span class="archived">· archived</span></span>
+        <span class="row-arrow">↗</span>
+      </a>
+      <a class="list-row" href="http://web.archive.org/web/20201127175526/https://www.twilio.com/learn/call-and-text-marketing/call-tracking-when-to-build-and-when-to-buy" target="_blank">
+        <span class="row-company tw">Twilio</span>
+        <span class="row-title">Call Tracking: When to Build and When to Buy</span>
+        <span class="row-type">Guide <span class="archived">· archived</span></span>
+        <span class="row-arrow">↗</span>
+      </a>
+      <a class="list-row" href="http://web.archive.org/web/20170624113100/https://www.twilio.com/learn/call-and-text-marketing/call-tracking-for-marketing-agencies" target="_blank">
+        <span class="row-company tw">Twilio</span>
+        <span class="row-title">Call Tracking for Marketing Agencies</span>
+        <span class="row-type">Guide <span class="archived">· archived</span></span>
+        <span class="row-arrow">↗</span>
+      </a>
+      <a class="list-row" href="http://web.archive.org/web/20171024035329/https://www.twilio.com/learn/call-and-text-marketing/track-calls-like-clicks" target="_blank">
+        <span class="row-company tw">Twilio</span>
+        <span class="row-title">Track Calls Like Clicks</span>
+        <span class="row-type">Guide <span class="archived">· archived</span></span>
         <span class="row-arrow">↗</span>
       </a>
     </section>
@@ -995,126 +1144,9 @@
     
     </section>
 
-    <section class="section" id="partners">
-      <div class="section-header">
-        <span class="section-title">Partner Solutions</span>
-        <span class="section-count">7</span>
-      </div>
-      <p class="section-intro">Positioned Meta's partner ecosystem for advertisers, from startup and SMB to enterprise, and measured which channels moved them to adopt.</p>
-      <div class="featured-row" style="cursor:default;">
-        <div class="thumb"><div class="thumb-placeholder meta-thumb"><div class="thumb-placeholder-label">Meta</div><div class="thumb-placeholder-type">Partner Campaign</div></div></div>
-        <div class="featured-body">
-          <div class="featured-top"><span class="featured-badge">Featured</span><span class="row-company meta">Meta</span></div>
-          <div class="featured-title">Partner Adoption Campaign</div>
-          <div class="featured-desc">Connected click-to-message advertisers with the right partners. Pilot 1 results shaped pilot 2: a streamlined funnel, region-specific partner recommendations, and a fixed mobile landing page.</div>
-          <div class="featured-meta">Partner GTM · Measured and iterated across two pilots</div>
-        </div>
-      </div>
-      <div class="stat-grid">
-        <div class="stat-cell"><div class="stat-cell-num">11.7K</div><div class="stat-cell-label">landing page visitors</div></div>
-        <div class="stat-cell"><div class="stat-cell-num">+27%</div><div class="stat-cell-label">conversion vs. pilot 1</div></div>
-        <div class="stat-cell"><div class="stat-cell-num">4x</div><div class="stat-cell-label">mobile CTR vs. pilot 1</div></div>
-        <div class="stat-cell"><div class="stat-cell-num">+183%</div><div class="stat-cell-label">vs. lead target</div></div>
-        <div class="stat-cell"><div class="stat-cell-num">1,365</div><div class="stat-cell-label">advertisers converted to partner spend</div></div>
-        <div class="stat-cell"><div class="stat-cell-num">$2.7M</div><div class="stat-cell-label">annual revenue impact</div></div>
-      </div>
-      <a class="list-row" href="https://web.archive.org/web/20210308183016/https://www.facebook.com/business/marketing-partners/creative-partners-video" target="_blank">
-        <span class="row-company meta">Meta</span>
-        <span class="row-title">Facebook Marketing Partners: Creative &amp; Video</span>
-        <span class="row-type">Partner Solution Page <span class="archived">· archived</span></span>
-        <span class="row-arrow">↗</span>
-      </a>
-      <a class="list-row" href="https://web.archive.org/web/20210226173953/https://www.facebook.com/business/marketing-partners/lead-ads-partners-for-business" target="_blank">
-        <span class="row-company meta">Meta</span>
-        <span class="row-title">Facebook Marketing Partners: Lead Ads</span>
-        <span class="row-type">Partner Solution Page <span class="archived">· archived</span></span>
-        <span class="row-arrow">↗</span>
-      </a>
-      <a class="list-row" href="https://web.archive.org/web/20210309172134/https://www.facebook.com/business/marketing-partners/messaging-partners-for-businesses/" target="_blank">
-        <span class="row-company meta">Meta</span>
-        <span class="row-title">Facebook Marketing Partners: Messaging</span>
-        <span class="row-type">Partner Solution Page <span class="archived">· archived</span></span>
-        <span class="row-arrow">↗</span>
-      </a>
-      <a class="list-row" href="https://web.archive.org/web/20210302065345/https://www.facebook.com/business/marketing-partners/partner-news/moving-with-video-playbook" target="_blank">
-        <span class="row-company meta">Meta</span>
-        <span class="row-title">Grow Your Business with Advice from Our Partners</span>
-        <span class="row-type">Playbook <span class="archived">· archived</span></span>
-        <span class="row-arrow">↗</span>
-      </a>
-      <a class="list-row" href="https://web.archive.org/web/20210303024705/https://www.facebook.com/business/marketing-partners/partner-news/introducing-new-ways-for-partners-to-support-businesses-advertising-on-facebook" target="_blank">
-        <span class="row-company meta">Meta</span>
-        <span class="row-title">Introducing New Ways for Partners to Support Businesses Advertising on Facebook</span>
-        <span class="row-type">Launch Post <span class="archived">· archived</span></span>
-        <span class="row-arrow">↗</span>
-      </a>
-      <a class="list-row" href="https://web.archive.org/web/20210302190721/https://www.facebook.com/business/marketing-partners/partner-news/introducing-a-brand-safety-certification-for-facebook-marketing-partners" target="_blank">
-        <span class="row-company meta">Meta</span>
-        <span class="row-title">Introducing a Brand Safety Certification for Facebook Marketing Partners</span>
-        <span class="row-type">Launch Post <span class="archived">· archived</span></span>
-        <span class="row-arrow">↗</span>
-      </a>
-    </section>
-
-    <section class="section" id="persona">
-      <div class="section-header">
-        <span class="section-title">Persona Solutions</span>
-        <span class="section-count">7</span>
-      </div>
-      <p class="section-intro">Twilio's marketing solutions, packaged for marketers and agencies rather than developers.</p>
-      <a class="featured-row" href="https://web.archive.org/web/20170704153358/https://drive.google.com/open?id=0B1zCrQ269g1haUtaRG43aVVRMjA" target="_blank">
-        <div class="thumb"><img src="thumb-twilio-roi.png" alt="Three Ways to Optimize Campaign ROI"></div>
-        <div class="featured-body">
-          <div class="featured-top">
-            <span class="featured-badge">Featured</span>
-            <span class="row-company tw">Twilio</span>
-          </div>
-          <div class="featured-title">Three Ways to Optimize Campaign ROI</div>
-          <div class="featured-desc">Translated call tracking APIs into campaign ROI strategies for marketing decision-makers.</div>
-          <div class="featured-meta">Ebook · Marketing persona <span class="archived">· archived</span></div>
-        </div>
-      </a>
-      <a class="list-row" href="https://web.archive.org/web/20201123062230/https://drive.google.com/file/d/1ssjR7Ie4koF1s3hmBPiXTVODYp-4K07L/view" target="_blank">
-        <span class="row-company tw">Twilio</span>
-        <span class="row-title">The Marketer&#x27;s Guide to APIs</span>
-        <span class="row-type">Ebook <span class="archived">· archived</span></span>
-        <span class="row-arrow">↗</span>
-      </a>
-      <a class="list-row" href="https://web.archive.org/web/20201022124357/https://www.twilio.com/learn/call-and-text-marketing/the-marketers-guide-to-text-messaging" target="_blank">
-        <span class="row-company tw">Twilio</span>
-        <span class="row-title">The Marketer&#x27;s Guide to Text Messaging</span>
-        <span class="row-type">Guide <span class="archived">· archived</span></span>
-        <span class="row-arrow">↗</span>
-      </a>
-      <a class="list-row" href="https://web.archive.org/web/20170704153358/https://martech.org/use-apis-increase-offline-conversions/" target="_blank">
-        <span class="row-company tw">Twilio</span>
-        <span class="row-title">Use APIs to Increase Offline Conversions</span>
-        <span class="row-type">Contributed Article · MarTech <span class="archived">· archived</span></span>
-        <span class="row-arrow">↗</span>
-      </a>
-      <a class="list-row" href="http://web.archive.org/web/20201127175526/https://www.twilio.com/learn/call-and-text-marketing/call-tracking-when-to-build-and-when-to-buy" target="_blank">
-        <span class="row-company tw">Twilio</span>
-        <span class="row-title">Call Tracking: When to Build and When to Buy</span>
-        <span class="row-type">Guide <span class="archived">· archived</span></span>
-        <span class="row-arrow">↗</span>
-      </a>
-      <a class="list-row" href="http://web.archive.org/web/20170624113100/https://www.twilio.com/learn/call-and-text-marketing/call-tracking-for-marketing-agencies" target="_blank">
-        <span class="row-company tw">Twilio</span>
-        <span class="row-title">Call Tracking for Marketing Agencies</span>
-        <span class="row-type">Guide <span class="archived">· archived</span></span>
-        <span class="row-arrow">↗</span>
-      </a>
-      <a class="list-row" href="http://web.archive.org/web/20171024035329/https://www.twilio.com/learn/call-and-text-marketing/track-calls-like-clicks" target="_blank">
-        <span class="row-company tw">Twilio</span>
-        <span class="row-title">Track Calls Like Clicks</span>
-        <span class="row-type">Guide <span class="archived">· archived</span></span>
-        <span class="row-arrow">↗</span>
-      </a>
-    </section>
-
     <section class="section" id="proof">
       <div class="section-header">
-        <span class="section-title">Customer Proof</span>
+        <span class="section-title">Customer Stories</span>
         <span class="section-count">4</span>
       </div>
       <a class="list-row" href="https://www.datadoghq.com/case-studies/auth0/" target="_blank">
@@ -1143,11 +1175,26 @@
       </a>
     </section>
 
+    <section class="section" id="decka">
+      <div class="section-header"><span class="section-title">Startup Advisory</span><span class="section-count">Ongoing</span></div>
+      <div class="decka-case">
+        <div class="featured-top"><span class="row-company decka">Decka</span><span class="archived">2026 · Founder collaboration</span></div>
+        <h3>Positioning an emerging AI-enabled product</h3>
+        <p>Decka brings groups together through live interactive experiences. I work directly with the founder on how to explain the product, who it serves and how to communicate its value.</p>
+        <div class="decka-details">
+          <div><h4>Challenge</h4><p>Make a flexible product easy to understand for people encountering it for the first time, while preserving its relevance across different use cases.</p></div>
+          <div><h4>My contribution</h4><p>Competitive and audience research, positioning recommendations, messaging architecture, homepage copy and launch communications.</p></div>
+          <div><h4>Editorial approach</h4><p>Start from the audience’s needs and the product experience. Develop a clear core narrative, then tailor content to specific audiences and channels.</p></div>
+        </div>
+        <div class="featured-meta">Ongoing advisory engagement · Selected work described at a high level</div>
+      </div>
+    </section>
+
   </div>
 </div>
 
 <div class="footer">
-  <p>Ece Aykac · Solutions Marketing · San Francisco, CA</p>
+  <p>Ece Aykac · Enterprise Content Marketing · San Francisco, CA</p>
   <div class="footer-links">
     <a href="mailto:eceergen@gmail.com">eceergen@gmail.com</a>
     <a href="https://www.linkedin.com/in/eceaykac/" target="_blank">LinkedIn</a>
@@ -1170,6 +1217,15 @@
 </script>
 
 <script>
+  // Sample and sidebar jumps must reveal any section hidden by a filter.
+  document.querySelectorAll('.sample-grid a, .sidebar nav a').forEach(link => {
+    link.addEventListener('click', () => {
+      const destination = document.querySelector(link.getAttribute('href'));
+      if (destination && destination.closest('.section')?.classList.contains('hidden')) {
+        document.querySelector('.tag[data-filter="all"]').click();
+      }
+    });
+  });
   // Tag filtering
   const tags = document.querySelectorAll('.tag');
   const allSections = document.querySelectorAll('.section');
